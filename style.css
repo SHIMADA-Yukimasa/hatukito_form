@@ -1,0 +1,152 @@
+/* A4縦用のベース設定 */
+@page {
+    size: A4 portrait; /* 縦の場合はjandscape */
+    margin: 0mm; /* 印刷時のヘッダー&フッターを非表示 */
+} 
+
+/* 各要素の余白リセット */
+*{
+    margin: 0mm;
+    padding: 0mm;
+}
+
+/* 印刷時の調子を整える */
+
+body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    line-height: 1.5em;
+}
+
+/* 印刷 1ページ用のコンテンツはここで定義 */
+.page {
+    width: 210mm; /* 用紙の横幅を改めて指定 */
+    height: 296.5mm; /* 高さには 0.5mm 余裕を持たせる */
+    page-break-after: always;
+    
+    box-sizing: border-box;
+    padding: 10mm 25mm; /* 用紙の余白 y軸 x軸*/
+    position: relative; /* 子要素の position: absolute; の top / bottom/ left / right で位置を決める */
+}
+
+/* 様式のタイトル */
+.form {
+    /* 配置 */
+    position: absolute;
+    top: 14.5mm;
+    left: 14mm;
+    width: 57mm;
+    height: 21mm;
+    
+   /* 枠線 */
+    box-shadow:
+        0 0 0 .3mm black,
+        0 0 0 2mm white,
+        0 0 0 3mm black;
+        
+    /* 書式設定 */
+    display: flex;
+    font-size:35pt;
+    font-feature-settings:"palt";
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    text-align-last: center;
+    font-weight: bolder;
+    
+    appearance: none;
+}
+
+
+/* 申し込み代表者 */
+.representative {
+    /* 配置 */
+   position: absolute;
+   top: 11mm;
+   left: 81mm;
+   width: 118mm;
+   height: 34mm; 
+   
+   /* 罫線 */
+   box-shadow: 0 0 0 .7mm;
+   
+   .title {
+        position: absolute;
+        top: 0mm;
+        left: 0mm;
+        width: 9mm;
+        height: 34mm;
+        
+        /* 罫線 */
+        border-right: .7mm solid;
+        
+        /* 書式 */
+        writing-mode: vertical-rl;
+        display: flex;
+        font-size:15pt;
+        font-feature-settings:"palt";
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        text-align-last: center;
+   }
+   
+   .address {
+        position: absolute;
+        top: 0mm;
+        left: 9mm;
+        right: 0mm;
+        bottom: 15mm;
+        
+        /* 罫線 */
+        border-bottom: .7mm solid;
+        
+        .mark {
+            position: absolute;
+            top: 0mm;
+            left: 3mm;
+        }
+        
+        .tell {
+            position: absolute;
+            top: 12mm;
+            left: 46mm;
+        }
+   }
+   
+   .name {
+    position: absolute;
+    top: 19mm;
+    left: 9mm;
+    bottom: 0mm;
+    right: 0mm;
+    
+        .simei {
+            position: absolute;
+            top: 0mm;
+            left: 3mm;
+        }
+   }
+
+}
+
+
+
+/* 画面で表示するときのみ適用する設定 */
+@media screen {
+    body {
+        background: #eee;
+    }
+    
+    .page {
+        background: white; /* 背景を白く */
+        box-shadow: 0 .5mm 2mm rgba(0,0,0,.3); /* ドロップシャドウ */
+        margin: 5mm auto;
+
+    }
+}
+
+/* 印刷時のみ適用する設定 */
+@media print {
+
+}
