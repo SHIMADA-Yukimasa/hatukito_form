@@ -4,6 +4,13 @@
     margin: 0mm; /* 印刷時のヘッダー&フッターを非表示 */
 } 
 
+select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  border-radius: 0;
+}
+
 /* 各要素の余白リセット */
 *{
     margin: 0mm;
@@ -54,6 +61,7 @@ body {
     text-align-last: center;
     font-weight: bolder;
     
+    /* selectorの要素を消す */
     appearance: none;
 }
 
@@ -128,6 +136,25 @@ body {
         }
    }
 
+}
+
+/* ####年度 */
+.nendo {
+position: absolute;
+top: 40mm;
+left: 14mm;
+width: 57mm;
+height: 7.5mm;
+
+    /* 書式設定 */
+    display: flex;
+    font-size: 23pt;
+    letter-spacing: 0.2em;
+    font-feature-settings:"palt";
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    text-align-last: center;
 }
 
 

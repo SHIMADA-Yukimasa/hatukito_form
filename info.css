@@ -1,0 +1,81 @@
+.info {
+    position: absolute;
+    top: 54mm;
+    left: 12mm;
+    width: 184mm;
+    height: 30mm;
+    
+    .info-soryo {
+        position: absolute;
+        top: 0mm;
+        left: 0mm;
+        right: 0mm;
+        height: 8mm;
+        border-bottom: .7mm solid;
+        
+    /* 書式設定 */
+    font-size:18pt;
+    font-weight: bold;
+    letter-spacing: 0em;
+    font-feature-settings:"palt";
+    
+        .b {
+            font-size: 23pt;
+            font-weight: bodler;
+        }
+    }
+
+    .info-annai {
+        position: absolute;
+        top: 12mm;
+        left: 5mm;
+        width: 81mm;
+        height: 17mm;
+        
+    /* 書式設定 */
+    font-size:10pt;
+    font-weight: bold;
+    letter-spacing: 0.02em;
+    line-height: 1.4;
+    font-feature-settings:"palt";
+    }
+
+    .cont-soryo {
+        position: absolute;
+        top: 12mm;
+        left: 92mm;
+        right: 0mm;
+        height: 17mm;
+        
+        box-shadow: 0 0 0 .5mm black;
+        
+        font-weight: bold;
+        
+        .info-kitou {
+            position: absolute;
+            top: 0mm;
+            left: 3mm;
+        }
+        
+        .info-goukei {
+            position: absolute;
+            top:0mm;
+            left: 37mm;
+        }
+        
+        .info-play {
+            position: absolute;
+            bottom: 0mm;
+            left: 26mm;
+        }
+        
+        .info-yen {
+            position: absolute;
+            bottom: 0mm;
+            right: 3mm;
+        }
+        
+
+    }
+
+}

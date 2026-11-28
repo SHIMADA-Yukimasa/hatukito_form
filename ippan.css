@@ -1,0 +1,26 @@
+.form-ippan {
+    position: absolute;
+    top: 87.5mm;
+    left: 12mm;
+    width: 184mm;
+    height: 197mm;
+    
+    
+    .prayer-table {
+        font-size: 12pt;
+        width: 100%;
+        table-layout: fixed; /* 列幅をwidth指定に合わせる */
+        border: .5mm solid;
+        border-collapse: collapse;
+
+       colgroup {
+        text-align: center;
+        border: .5mm solid;
+        border-collapse: collapse;
+       } 
+       .col-wish {width: 36mm;}
+       .col-name {width: 57mm;}
+       .col-address {width: 74mm;}
+       
+    }
+}

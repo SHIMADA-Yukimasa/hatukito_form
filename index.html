@@ -1,11 +1,17 @@
 <!DOCTYPE html>
 <html lang="ja">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="info.css">
+    <link rel="stylesheet" href="yaku.css">
+    <link rel="stylesheet" href="ippan.css">
+    <link rel="stylesheet" href="hoshi.css">
     <title>A4印刷用CSSのテスト</title>
 </head>
+
 <body>
     <section class="page">
 
@@ -15,7 +21,7 @@
             <option value=>一般祈祷</option>
             <option value=>星まつり</option>
         </select>
-        
+
         <div class="representative">
             <div class="title">申込代表者</div>
             <div class="address">
@@ -27,7 +33,64 @@
             </div>
         </div>
 
-    </section>    
-    
+        <div class="nendo">####年度</div>
+
+
+
+
+        <div class="info">
+            <div class="info-soryo">※御祈祷送料 　祈祷1本につき　<span class="b">３００円</span></div>
+
+            <div class="info-annai">ご参拝になれない場合、ご祈祷札は原則として申込代表者に一括郵送致します。それぞれの方へ個別に郵送希望の方はその旨を備考に明記ください。</div>
+
+            <div class="cont-soryo">
+                <div class="info-kitou">ご祈祷</div>
+                <div class="info-goukei">送料合計</div>
+                <div class="info-play">本</div>
+                <div class="info-yen">円</div>
+            </div>
+        </div>
+
+
+
+        <div class="form-ippan">
+            <table class="prayer-table">
+            <colgroup>
+                <col class="col-wish">
+                <col class="col-name">
+                <col class="col-address">
+                <col class="col-fee">
+            </colgroup>
+            <thead>
+                <tr>
+                    <th>願い事</th>
+                    <th>氏　名（ふりがな）</th>
+                    <th>住　所</th>
+                    <th>祈祷料</th>
+                </tr>
+            </thead>
+                <tr>
+                    <td>
+                        <div class="p-wish">家内安全</div>
+                    </td>
+                    <td>
+                        <div class="p-name">？</div>
+                    </td>
+                    <td>
+                        <div class="p-address">安来</div>
+                    </td>
+                    <td>
+                        <div class="p-fee">6千円</div>
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+
+
+
+    </section>
+
 </body>
+
 </html>
